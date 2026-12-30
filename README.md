@@ -257,8 +257,3 @@ others.
 `cool-ai.el` brings it all together. `test/run.sh` compiles a copy of the
 package and runs the tests, for which it needs neither an account nor the
 network. `test/run.sh dock` runs only those with “dock” in their name.
-
-## License
-
-This work is in the public domain. Where the law doesn’t have that, it is
-licensed under the Creative Commons Zero (CC0). It comes without any warranty.
